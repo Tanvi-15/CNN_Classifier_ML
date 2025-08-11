@@ -68,12 +68,12 @@ By using **readily available RGB images**, this project proves that effective de
 
 | Self-Made CNN | Keras CNN |
 |---------------|-----------|
-| ![PyTorch Confusion Matrix](confusion_matrix.png) | ![Keras Confusion Matrix](confusion_matrix_keras.png) |
+| ![PyTorch Confusion Matrix](Images/confusion_matrix.png) | ![Keras Confusion Matrix](Images/confusion_matrix_keras.png) |
 
 **Prediction Grids:**
 
 | Self-Made CNN | Keras CNN |
 |---------------|-----------|
-| ![PyTorch Grid](grid_self.png) | ![Keras Grid](grid_keras.png) |
+| ![PyTorch Grid](Images/grid_self.png) | ![Keras Grid](Images/grid_keras.png) |
 
 ---
